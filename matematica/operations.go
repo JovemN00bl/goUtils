@@ -1,11 +1,11 @@
 package matematica
 
-func soma(a, b int) int {
+func Soma(a, b int) int {
 	return a + b
 }
-func subtracao(a, b int) int {
+func Subtracao(a, b int) int {
 	return a - b
 }
-func multiplicacao(a, b int) int {
+func Multiplicacao(a, b int) int {
 	return a * b
 }
